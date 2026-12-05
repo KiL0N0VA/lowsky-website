@@ -636,9 +636,18 @@ sh1 {
 	display: grid;
 	grid-column: 3 / span 3;
 	grid-row: 3 / span 1;
+	
+	/* NEW: Internal grid structure */
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: minmax(0, 1fr) auto;
 
 	width: 90%;
     height: 100%;
+	
+	/* NEW: prevent content-driven expansion*/
+	min-width: 0;
+	min-height: 0;
+	
 	background: linear-gradient(to left, rgb(93, 213, 255,0) 5%,rgb(93, 213, 255,1) 100%);
 	border: 0px solid #5DD5FF;
 	margin: 4px 0 0 4px;
@@ -649,9 +658,18 @@ sh1 {
 	display: grid;
 	grid-column: 6 / span 3;
 	grid-row: 3 / span 1;
+	
+	/* NEW: Internal grid structure */
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: minmax(0, 1fr) auto;
 
 	width: 90%;
     height: 100%;
+	
+	/* NEW: prevent content-driven expansion*/
+	min-width: 0;
+	min-height: 0;
+	
 	background: linear-gradient(to left, rgb(93, 213, 255,0) 5%,rgb(93, 213, 255,1) 100%);	
 	border: 0px solid #5DD5FF;
 	margin: 4px 0 0 4px;
@@ -662,9 +680,18 @@ sh1 {
 	display: grid;
 	grid-column: 9 / span 3;
 	grid-row: 3 / span 1;
+	
+	/* NEW: Internal grid structure */
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: minmax(0, 1fr) auto;
 
 	width: 90%;
     height: 100%;
+	
+	/* NEW: prevent content-driven expansion*/
+	min-width: 0;
+	min-height: 0;
+	
 	background: linear-gradient(to left, rgb(93, 213, 255,0) 5%,rgb(93, 213, 255,1) 100%);
 	border: 0px solid #5DD5FF;
 	margin: 4px 0 0 4px;
@@ -772,17 +799,18 @@ sh1 {
 }	
 
 .prd-img2 {
-	position: absolute;
-	bottom: 0;
-	right: 1%;
-	top: auto;
-	left: auto;
-
-	width: 74%;
-	height: 10%
-
+	grid-column: 1;
+	grid-row: 1;
+	justify-self: end;
+	align-self: start;
+	
+	width: 70%;
+	height: auto;
+	max-width: 100%;
+	max-height: 100%;
+	
 	object-fit: contain;
-	object-position: center;
+	object-position: top right;
 
 }	
 /* ===================== FRAME-GRID =====================
