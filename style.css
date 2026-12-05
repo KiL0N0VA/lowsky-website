@@ -772,19 +772,17 @@ sh1 {
 }	
 
 .prd-img2 {
-	grid-column: 1;
-	grid-row: 1;
-	justify-self: end;
-	align-self: start;
-	
-	width: 90%;
-	height: auto;
-	aspect-ratio: 1/1;
-	max-width: 100%;
-	max-height: 100%;
-	
+	position: absolute;
+	bottom: 0;
+	right: 1%;
+	top: auto;
+	left: auto;
+
+	width: 74%;
+	height: 10%
+
 	object-fit: contain;
-	object-position: top right;
+	object-position: center;
 
 }	
 /* ===================== FRAME-GRID =====================
