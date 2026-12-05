@@ -770,6 +770,23 @@ sh1 {
 	object-position: top right;
 
 }	
+
+.prd-img2 {
+	grid-column: 1;
+	grid-row: 1;
+	justify-self: end;
+	align-self: start;
+	
+	width: 90%;
+	height: auto;
+	aspect-ratio: 1/1;
+	max-width: 100%;
+	max-height: 100%;
+	
+	object-fit: contain;
+	object-position: top right;
+
+}	
 /* ===================== FRAME-GRID =====================
 	   | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
 	 1 | ------------------ nav-bar ----------------------  
